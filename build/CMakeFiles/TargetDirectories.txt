@@ -1,0 +1,3 @@
+C:/Users/djrom/Downloads/test/build/CMakeFiles/hello-world.dir
+C:/Users/djrom/Downloads/test/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/djrom/Downloads/test/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,4 @@
+[WARNING] Logging initialized
+[WARNING] memory allocated
+[ERROR] couldnt open file
+[INFO] updated log level
